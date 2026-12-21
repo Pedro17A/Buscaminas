@@ -1,5 +1,5 @@
 package juego;
 
 public class Tablero {
-    private int numLugar;
+    private int numMinas;
 }
